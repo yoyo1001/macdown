@@ -38,6 +38,13 @@ DOMAIN-SUFFIX,hd.kuktxu.com
 DOMAIN-SUFFIX,setup.ffzy-ting.com
 DOMAIN-SUFFIX,svip.ryiplay18.com
 DOMAIN-SUFFIX,v13.wsyzyts.vip
+DOMAIN-SUFFIX,vod.ffzy-plays50.com
+DOMAIN-SUFFIX,svip.ryplay14.com
+DOMAIN-SUFFIX,super.ffzy-online6.com:
+DOMAIN-SUFFIX,svip.ryplay14.com
+DOMAIN-SUFFIX,v14.wsyzyts.vip
+DOMAIN-SUFFIX,lz15.alzcname.com
+DOMAIN-SUFFIX,ocsp.digicert.com
 
 # 域名关键字匹配
 DOMAIN-KEYWORD,apple
@@ -67,6 +74,8 @@ DOMAIN-KEYWORD,mac89
 DOMAIN-KEYWORD,macxf
 DOMAIN-KEYWORD,nnddssaaddeeyy
 DOMAIN-KEYWORD,haikouyousheng.com
+DOMAIN-KEYWORD,ffzy
+DOMAIN-KEYWORD,feifei
 
 
 # 360
