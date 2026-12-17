@@ -20,6 +20,17 @@ DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,icloud.com
 DOMAIN-SUFFIX,ipv6.msftconnecttest.com
 DOMAIN-SUFFIX,gh-proxy.com
+DOMAIN-SUFFIX,vod.feifei-video.com
+DOMAIN-SUFFIX,vod.feifei-kan.com
+DOMAIN-SUFFIX,vip.ffzy-plays.com
+DOMAIN-SUFFIX,r9ronaldo.top
+DOMAIN-SUFFIX,api.r9ronaldo.top
+DOMAIN-SUFFIX,source.r9ronaldo.top
+DOMAIN-SUFFIX,pic.youkupic.com
+DOMAIN-SUFFIX,shandianpic.vip
+DOMAIN-SUFFIX,img.lzipic.com
+DOMAIN-SUFFIX,img.ffzy888.com
+DOMAIN-SUFFIX,image.jinyingimage.com
 
 # 域名关键字匹配
 DOMAIN-KEYWORD,apple
