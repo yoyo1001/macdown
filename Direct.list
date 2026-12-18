@@ -55,6 +55,7 @@ DOMAIN-SUFFIX,img1.wsyzy.org
 DOMAIN-SUFFIX,images.ctfassets.net
 DOMAIN-SUFFIX,pic.ry-pic.com
 DOMAIN-SUFFIX,img.202766.xyz
+DOMAIN-SUFFIX,vip.lz-cdn3.com
 
 
 # 域名关键字匹配
@@ -90,6 +91,8 @@ DOMAIN-KEYWORD,feifei
 DOMAIN-KEYWORD,lzcdn
 DOMAIN-KEYWORD,cdnlz
 DOMAIN-KEYWORD,ryplay
+DOMAIN-KEYWORD,lz-cdn
+DOMAIN-KEYWORD,cnd-lz
 
 
 
